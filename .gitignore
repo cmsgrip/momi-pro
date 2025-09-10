@@ -27,3 +27,9 @@ composer.lock
 # IDE
 .idea/
 .vscode/
+
+# Project History
+HISTORY.md
+
+# Gemini Prompt
+GEMINI_PROMPT.md
