@@ -1,0 +1,341 @@
+/* WooCommerce Custom Styles for Momi Pro */
+
+/* Modern Product Card Styles */
+.woocommerce ul.products li.product-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    text-align: center;
+    padding: 0;
+    position: relative;
+}
+
+.woocommerce ul.products li.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.product-card-inner {
+    padding: 20px;
+}
+
+.product-image-wrapper {
+    margin-bottom: 15px;
+}
+
+.product-image-wrapper img {
+    border-radius: 10px;
+}
+
+.product-info h2.woocommerce-loop-product__title {
+    font-size: 16px;
+    color: #2c3e50;
+    margin: 0 0 10px;
+}
+
+.product-info .star-rating {
+    margin: 0 auto 10px;
+}
+
+.product-info .price {
+    color: #5d9fff;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.product-info .price del {
+    opacity: 0.5;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.product-info .price ins {
+    text-decoration: none;
+}
+
+.product-actions .button {
+    background: #5d9fff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.product-actions .button:hover {
+    background: #4a8eff;
+    color: white;
+}
+
+/* Sale badge */
+.woocommerce span.onsale {
+    background: #ff7eb5;
+    color: white;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 12px;
+    line-height: 45px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 1;
+    margin: 0;
+}
+
+/* Single product page */
+.woocommerce div.product {
+    position: relative;
+}
+
+.woocommerce div.product .product_title {
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.woocommerce div.product p.price {
+    color: #5d9fff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.woocommerce div.product .woocommerce-product-details__short-description {
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.woocommerce .quantity .qty {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.woocommerce .cart .button {
+    background: #5d9fff;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+    border: none;
+}
+
+.woocommerce .cart .button:hover {
+    background: #4a8eff;
+    color: white;
+}
+
+/* Cart page */
+.woocommerce-cart .woocommerce {
+    padding: 40px 0;
+}
+
+.woocommerce table.shop_table {
+    border-radius: 10px;
+    border: 1px solid #eaeaea;
+}
+
+.woocommerce table.shop_table th {
+    background: #f8f9fa;
+    border: none;
+    padding: 15px;
+    font-weight: 600;
+}
+
+.woocommerce table.shop_table td {
+    border-top: 1px solid #eaeaea;
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.woocommerce .cart_totals {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.woocommerce .cart_totals h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.woocommerce .wc-proceed-to-checkout a.checkout-button {
+    background: #5d9fff;
+    color: white;
+    padding: 15px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+    display: block;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.woocommerce .wc-proceed-to-checkout a.checkout-button:hover {
+    background: #4a8eff;
+    color: white;
+}
+
+/* Checkout page */
+.woocommerce-checkout .woocommerce {
+    padding: 40px 0;
+}
+
+.woocommerce-checkout .col2-set {
+    margin-bottom: 40px;
+}
+
+.woocommerce-checkout h3 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.woocommerce form .form-row {
+    margin-bottom: 20px;
+}
+
+.woocommerce form .form-row label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.woocommerce form .form-row input,
+.woocommerce form .form-row textarea,
+.woocommerce form .form-row select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.woocommerce #payment {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.woocommerce #place_order {
+    background: #5d9fff;
+    color: white;
+    padding: 15px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+    width: 100%;
+    border: none;
+    transition: all 0.3s;
+}
+
+.woocommerce #place_order:hover {
+    background: #4a8eff;
+    color: white;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .woocommerce ul.products li.product {
+        width: 48%;
+        float: left;
+        margin-right: 4%;
+    }
+    
+    .woocommerce ul.products li.product:nth-child(2n) {
+        margin-right: 0;
+    }
+    
+    .woocommerce div.product .product_title {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .woocommerce ul.products li.product {
+        width: 100%;
+        float: none;
+        margin-right: 0;
+    }
+}
+
+/* Shop Header */
+.woocommerce .woocommerce-products-header {
+    margin-bottom: 40px;
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 20px;
+}
+
+.woocommerce .woocommerce-products-header h1 {
+    font-size: 36px;
+    color: #2c3e50;
+}
+
+.woocommerce .woocommerce-result-count {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.woocommerce .woocommerce-ordering {
+    float: right;
+}
+
+/* Product Grid Layout */
+.woocommerce ul.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.woocommerce ul.products li.product {
+    margin-bottom: 0; /* Remove default margin */
+}
+
+/* Pagination */
+.woocommerce nav.woocommerce-pagination {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.woocommerce nav.woocommerce-pagination ul {
+    display: inline-block;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #eaeaea;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.woocommerce nav.woocommerce-pagination ul li {
+    display: inline-block;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a,
+.woocommerce nav.woocommerce-pagination ul li span {
+    display: block;
+    padding: 10px 15px;
+    color: #6c757d;
+    transition: all 0.3s;
+}
+
+.woocommerce nav.woocommerce-pagination ul li a:hover,
+.woocommerce nav.woocommerce-pagination ul li span.current {
+    background-color: #5d9fff;
+    color: white;
+}

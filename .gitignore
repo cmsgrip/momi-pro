@@ -1,0 +1,29 @@
+# WordPress
+.DS_Store
+Thumbs.db
+wp-config.php
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/cache-enabler/
+sitemap.xml
+sitemap.xml.gz
+*.log
+wp-content/et-cache/
+wp-content/debug.log
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer
+vendor/
+composer.lock
+
+# IDE
+.idea/
+.vscode/
